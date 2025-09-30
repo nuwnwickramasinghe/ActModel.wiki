@@ -1,0 +1,4 @@
+workspace
+libraries
+products
+tables.
